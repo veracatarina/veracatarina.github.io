@@ -1200,7 +1200,20 @@ const posts = [
     imagem: "https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/noticias/imagens/dia-deficiencia-visual-sapucaia-do-sul-advocacia-vera-catarina.jpg",
     destaque: false
   },
-
+// ==========================================================
+//  POSTAGEM — 27/11/2026 (sexta-feira)
+// ==========================================================
+{
+  titulo: "13º salário e verbas rescisórias: o que a empresa deve pagar no fim do ano",
+  link: "https://veracatarina.adv.br/noticias/verbas-rescisorias-13-salario-sapucaia-do-sul.html",
+  resumo: "A empresa não pagou o 13º ou as verbas rescisórias? Saiba quais são seus direitos, os prazos legais e como cobrar judicialmente. Atendimento em Sapucaia do Sul e região.",
+  data: "27/11/2026",
+  horario: "09:00",
+  categoria: "direito-trabalhista",
+  categoriaLabel: "📋 Direito Trabalhista",
+  imagem: "https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/noticias/imagens/verbas-rescisorias-13-salario-sapucaia-do-sul-advocacia-vera-catarina.jpg",
+  destaque: false
+},
   // ==========================================================
   //  BLOCO 11: DATAS COMEMORATIVAS (2027)
   //  Dias especiais podem ter mais de 2 postagens
