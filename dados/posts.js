@@ -1179,6 +1179,32 @@ const posts = [
     imagem: "https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/noticias/imagens/verbas-rescisorias-13-salario-sapucaia-do-sul-advocacia-vera-catarina.jpg",
     destaque: false
   },
+    // ==========================================================
+  //  POSTAGENS REPROGRAMADAS — 01/12 e 04/12/2026
+  //  (HTMLs recriados; originalmente planejados para 15/07/2026)
+  // ==========================================================
+  {
+    titulo: "Separação Consensual x Litigiosa: Qual a melhor saída?",
+    link: "https://veracatarina.adv.br/noticias/separacao-consensual-litigiosa.html",
+    resumo: "Conheça as diferenças entre separação consensual e litigiosa, os custos envolvidos, o tempo de duração e saiba qual caminho é mais adequado para o seu caso.",
+    data: "01/12/2026",
+    horario: "09:00",
+    categoria: "direito-familia",
+    categoriaLabel: "👨‍👩‍👧‍👦 Direito de Família",
+    imagem: "https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/noticias/imagens/separacao-consensual-litigiosa-advocacia-vera-catarina.jpg",
+    destaque: false
+  },
+  {
+    titulo: "Inventário e Usucapião em Sapucaia do Sul: Regularize seu imóvel",
+    link: "https://veracatarina.adv.br/noticias/inventario-usucapiao-sapucaia-do-sul.html",
+    resumo: "Seja para transferir um patrimônio após um falecimento ou para regularizar um imóvel sem escritura, o Direito Imobiliário oferece soluções com quem tem 40 anos de experiência.",
+    data: "04/12/2026",
+    horario: "09:00",
+    categoria: "direito-civil",
+    categoriaLabel: "🏛️ Direito Civil",
+    imagem: "https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/noticias/imagens/inventario-usucapiao-sapucaia-do-sul-advocacia-vera-catarina.jpg",
+    destaque: false
+  },
 
   // ==========================================================
   //  BLOCO 11: DATAS COMEMORATIVAS (2027)
