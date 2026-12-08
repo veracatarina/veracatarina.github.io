@@ -1205,7 +1205,21 @@ const posts = [
     imagem: "https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/noticias/imagens/inventario-usucapiao-sapucaia-do-sul-advocacia-vera-catarina.jpg",
     destaque: false
   },
-
+  // ==========================================================
+  //  POSTAGEM — 08/12/2026 (terça-feira) · Feriado Municipal + Dia da Justiça
+  //  Nossa Senhora da Conceição — Padroeira de Sapucaia do Sul
+  // ==========================================================
+  {
+    titulo: "Nossa Senhora da Conceição e o Dia da Justiça: a padroeira de Sapucaia do Sul, o feriado municipal e o feriado forense",
+    link: "https://veracatarina.adv.br/noticias/nossa-senhora-conceicao-padroeira-sapucaia-do-sul.html",
+    resumo: "8 de dezembro é feriado municipal em Sapucaia do Sul (padroeira Nossa Senhora da Conceição) e feriado forense em todo o Brasil (Dia da Justiça). Entenda a história, o que muda para trabalhadores e operadores do Direito, e a relação entre fé, trabalho e cidadania.",
+    data: "08/12/2026",
+    horario: "09:00",
+    categoria: "institucional",
+    categoriaLabel: "🎄 Feriado Municipal · Nossa Senhora da Conceição + ⚖️ Dia da Justiça",
+    imagem: "https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/noticias/imagens/nossa-senhora-conceicao-padroeira-sapucaia-do-sul-advocacia-vera-catarina.jpg",
+    destaque: true
+  },
   // ==========================================================
   //  BLOCO 11: DATAS COMEMORATIVAS (2027)
   // ==========================================================
