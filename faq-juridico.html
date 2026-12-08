@@ -3,17 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="/redirect.js"></script> <!-- ← SCRIPT REDIRECT NOVO DOMÍNIO -->
+  <script src="/redirect.js"></script>
   <meta name="author" content="Fábio Wlademir | Advocacia Vera Catarina">
   <meta name="description" content="Perguntas Frequentes sobre Direito: Família, Criminal, Trabalhista, Digital, Consumidor, Previdenciário, Infância, Civil, Empresarial, Correspondente, Leis e Tecnologia. Tire suas dúvidas com a Dra. Vera Catarina.">
-  <meta name="keywords" content="perguntas frequentes, FAQ jurídico, dúvidas sobre direito, advogada sapucaia, direito de família, direito criminal, direito trabalhista, direito digital, correspondente jurídico, lei felca, eca digital, provas digitais">
+  <meta name="keywords" content="perguntas frequentes, FAQ jurídico, dúvidas sobre direito, advogada sapucaia, direito de família, direito criminal, direito trabalhista, direito digital, correspondente jurídico, lei felca, eca digital, provas digitais, feriado forense, dia da justiça">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
-  <link rel="canonical" href="https://veracatarina.github.io/faq-juridico.html">
+
+  <!-- ✅ CORRIGIDO: canonical aponta para o novo domínio -->
+  <link rel="canonical" href="https://veracatarina.adv.br/faq-juridico.html">
+
   <meta property="og:title" content="Perguntas Frequentes (FAQ) | Advocacia Vera Catarina">
   <meta property="og:description" content="Tire suas dúvidas sobre Direito de Família, Criminal, Trabalhista, Digital e mais. Respostas claras e objetivas da Dra. Vera Catarina.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://veracatarina.github.io/faq-juridico.html">
+  <!-- ✅ CORRIGIDO: og:url aponta para o novo domínio -->
+  <meta property="og:url" content="https://veracatarina.adv.br/faq-juridico.html">
   <meta property="og:image" content="https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/faq-juridico-perguntas-frequentes-advocacia.jpg">
   <meta property="og:image:alt" content="Perguntas Frequentes (FAQ) – Dúvidas sobre Direito de Família, Criminal, Trabalhista, Digital e mais – Advocacia Vera Catarina">
   <meta property="og:image:width" content="1200">
@@ -30,28 +34,18 @@
   <link rel="stylesheet" href="/acessibilidade.css">
 
   <style>
-    /* ===== ESTILOS PADRÃO ===== */
     :root {
-      --primary-dark: #0b251e;
-      --primary: #143d33;
-      --secondary: #0f172a;
-      --accent: #c5a880;
-      --accent-hover: #b39369;
-      --danger: #991b1b;
-      --text-dark: #1e293b;
-      --text-light: #64748b;
-      --bg-light: #f8fafc;
-      --border: #e2e8f0;
-      --shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.05);
+      --primary-dark: #0b251e; --primary: #143d33; --secondary: #0f172a;
+      --accent: #c5a880; --accent-hover: #b39369; --danger: #991b1b;
+      --text-dark: #1e293b; --text-light: #64748b;
+      --bg-light: #f8fafc; --border: #e2e8f0;
     }
-
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; color: var(--text-dark); background: #ffffff; line-height: 1.6; padding-top: 120px; }
+    body { font-family: 'Inter', sans-serif; color: var(--text-dark); background: #fff; line-height: 1.6; padding-top: 120px; }
     .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
-    h1, h2, h3, h4, .brand-font { font-family: 'Cinzel', serif; }
+    h1, h2, h3, h4 { font-family: 'Cinzel', serif; }
 
-    /* ===== TOP BAR ===== */
     .top-bar { background: #061612; height: 40px; position: fixed; top: 0; left: 0; right: 0; z-index: 1001; border-bottom: 1px solid rgba(197, 168, 128, 0.2); display: flex; align-items: center; }
     .top-container { display: flex; justify-content: space-between; align-items: center; width: 100%; font-size: 0.8rem; color: #cbd5e1; }
     .top-socials { display: flex; gap: 15px; }
@@ -61,449 +55,92 @@
     .top-contact-info span i { color: var(--accent); margin-right: 4px; }
     .top-contact-info .obs-tel { font-size: 0.7rem; color: #94a3b8; font-weight: normal; margin-left: 2px; }
 
-    /* ===== HEADER ===== */
     header { position: fixed; top: 40px; left: 0; right: 0; height: 80px; background: rgba(11, 37, 30, 0.98); backdrop-filter: blur(10px); z-index: 1000; border-bottom: 2px solid var(--accent); display: flex; align-items: center; }
     .nav-container { display: flex; justify-content: space-between; align-items: center; width: 100%; }
-    .logo { color: white; text-decoration: none; display: flex; flex-direction: column; z-index: 1002; }
-    .logo .main-txt { color: white; font-size: 1.2rem; font-weight: 700; letter-spacing: 1px; }
+    .logo { color: #fff; text-decoration: none; display: flex; flex-direction: column; z-index: 1002; }
+    .logo .main-txt { color: #fff; font-size: 1.2rem; font-weight: 700; letter-spacing: 1px; }
     .logo .sub-txt { color: var(--accent); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px; }
-
     .menu-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; z-index: 1002; background: transparent; border: none; }
-    .menu-toggle span { width: 25px; height: 3px; background: white; transition: all 0.3s ease; }
+    .menu-toggle span { width: 25px; height: 3px; background: #fff; transition: all 0.3s ease; }
     #menu-checkbox { display: none; }
+    .nav-menu { display: flex; list-style: none; gap: 14px; align-items: center; }
+    .nav-menu > li { position: relative; list-style: none; }
+    .nav-menu > li > a { color: #e2e8f0; text-decoration: none; font-size: 0.78rem; font-weight: 600; transition: color 0.2s, border-color 0.2s; text-transform: uppercase; letter-spacing: 0.3px; padding: 4px 0; border-bottom: 2px solid transparent; display: inline-block; }
+    .nav-menu > li > a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+    .nav-menu > li > a.ativo { color: var(--accent); border-bottom-color: var(--accent); }
+    .btn-emergency-nav { background: var(--danger); color: #fff !important; padding: 6px 14px; border-radius: 4px; display: inline-flex; align-items: center; gap: 6px; font-size: 0.75rem !important; animation: pulse 2s infinite; border: none !important; border-bottom: none !important; }
+    .btn-emergency-nav:hover { background: #b91c1c; color: #fff !important; border-bottom: none !important; }
+    .dropdown-content { display: none; position: absolute; top: 100%; left: 0; background: rgba(11, 37, 30, 0.98); backdrop-filter: blur(10px); min-width: 200px; border: 1px solid var(--accent); border-radius: 6px; padding: 8px 0; box-shadow: 0 8px 25px rgba(0,0,0,0.3); z-index: 1003; }
+    .dropdown-content li { display: block; margin: 0; padding: 0; }
+    .dropdown-content li a { display: block; padding: 10px 20px; color: #e2e8f0; text-decoration: none; font-size: 0.78rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.3px; border-bottom: none !important; transition: background 0.2s; }
+    .dropdown-content li a:hover { background: rgba(197, 168, 128, 0.15); color: var(--accent); }
+    .dropdown:hover .dropdown-content { display: block; }
+    .dropbtn i { transition: transform 0.2s; }
+    .dropdown:hover .dropbtn i { transform: rotate(180deg); }
 
-    /* ===== NAVEGAÇÃO PRINCIPAL ===== */
-    .nav-menu {
-      display: flex;
-      list-style: none;
-      gap: 14px;
-      align-items: center;
-    }
-    .nav-menu > li {
-      position: relative;
-      list-style: none;
-    }
-    .nav-menu > li > a {
-      color: #e2e8f0;
-      text-decoration: none;
-      font-size: 0.78rem;
-      font-weight: 600;
-      transition: color 0.2s, border-color 0.2s;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-      padding: 4px 0;
-      border-bottom: 2px solid transparent;
-      display: inline-block;
-    }
-    .nav-menu > li > a:hover {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-    .nav-menu > li > a.ativo {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-    .btn-emergency-nav {
-      background: var(--danger);
-      color: white !important;
-      padding: 6px 14px;
-      border-radius: 4px;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.75rem !important;
-      animation: pulse 2s infinite;
-      border: none !important;
-      border-bottom: none !important;
-    }
-    .btn-emergency-nav:hover {
-      background: #b91c1c;
-      color: white !important;
-      border-bottom: none !important;
-    }
-
-    /* ===== DROPDOWN ===== */
-    .dropdown-content {
-      display: none;
-      position: absolute;
-      top: 100%;
-      left: 0;
-      background: rgba(11, 37, 30, 0.98);
-      backdrop-filter: blur(10px);
-      min-width: 200px;
-      border: 1px solid var(--accent);
-      border-radius: 6px;
-      padding: 8px 0;
-      box-shadow: 0 8px 25px rgba(0,0,0,0.3);
-      z-index: 1003;
-    }
-    .dropdown-content li {
-      display: block;
-      margin: 0;
-      padding: 0;
-    }
-    .dropdown-content li a {
-      display: block;
-      padding: 10px 20px;
-      color: #e2e8f0;
-      text-decoration: none;
-      font-size: 0.78rem;
-      font-weight: 500;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-      border-bottom: none !important;
-      transition: background 0.2s;
-    }
-    .dropdown-content li a:hover {
-      background: rgba(197, 168, 128, 0.15);
-      color: var(--accent);
-    }
-    .dropdown:hover .dropdown-content {
-      display: block;
-    }
-    .dropbtn i {
-      transition: transform 0.2s;
-    }
-    .dropdown:hover .dropbtn i {
-      transform: rotate(180deg);
-    }
-
-    /* ===== HERO ===== */
-    .page-hero {
-      background: linear-gradient(rgba(11, 37, 30, 0.92), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1200') center/cover;
-      color: white;
-      padding: 70px 0 60px;
-      text-align: center;
-      border-bottom: 4px solid var(--accent);
-    }
-    .page-hero h1 {
-      font-size: clamp(2rem, 4vw, 3rem);
-      margin-bottom: 10px;
-      font-weight: 500;
-    }
+    .page-hero { background: linear-gradient(rgba(11, 37, 30, 0.92), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=1200') center/cover; color: #fff; padding: 70px 0 60px; text-align: center; border-bottom: 4px solid var(--accent); }
+    .page-hero h1 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 10px; font-weight: 500; }
     .page-hero h1 span { color: var(--accent); }
-    .page-hero p {
-      font-size: clamp(0.95rem, 2vw, 1.15rem);
-      color: #cbd5e1;
-      max-width: 650px;
-      margin: 0 auto;
-    }
+    .page-hero p { font-size: clamp(0.95rem, 2vw, 1.15rem); color: #cbd5e1; max-width: 650px; margin: 0 auto; }
 
-    /* ===== CONTEÚDO ===== */
     .content-section { padding: 60px 0; }
-    .content-section h2 {
-      font-size: 1.8rem;
-      color: var(--primary-dark);
-      margin: 40px 0 15px;
-      position: relative;
-      padding-bottom: 10px;
-    }
-    .content-section h2::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 50px;
-      height: 3px;
-      background: var(--accent);
-    }
+    .content-section h2 { font-size: 1.8rem; color: var(--primary-dark); margin: 40px 0 15px; position: relative; padding-bottom: 10px; }
+    .content-section h2::after { content: ''; position: absolute; bottom: 0; left: 0; width: 50px; height: 3px; background: var(--accent); }
     .content-section p { font-size: 1rem; color: var(--text-dark); margin-bottom: 20px; }
 
-    .filtro-faq {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      justify-content: center;
-      margin: 20px 0 30px;
-    }
-    .filtro-faq button {
-      background: var(--bg-light);
-      border: 1px solid var(--border);
-      padding: 8px 20px;
-      border-radius: 30px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-dark);
-      cursor: pointer;
-      transition: all 0.2s;
-      font-family: 'Inter', sans-serif;
-    }
-    .filtro-faq button:hover {
-      background: var(--primary);
-      color: white;
-      border-color: var(--primary);
-    }
-    .filtro-faq button.ativo {
-      background: var(--accent);
-      color: var(--primary-dark);
-      border-color: var(--accent);
-    }
+    .filtro-faq { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 20px 0 30px; }
+    .filtro-faq button { background: var(--bg-light); border: 1px solid var(--border); padding: 8px 20px; border-radius: 30px; font-size: 0.8rem; font-weight: 600; color: var(--text-dark); cursor: pointer; transition: all 0.2s; font-family: 'Inter', sans-serif; }
+    .filtro-faq button:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .filtro-faq button.ativo { background: var(--accent); color: var(--primary-dark); border-color: var(--accent); }
 
-    .faq-categoria {
-      margin-bottom: 30px;
-    }
-    .faq-categoria h3 {
-      font-size: 1.3rem;
-      color: var(--primary-dark);
-      margin-bottom: 15px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      border-bottom: 2px solid var(--accent);
-      padding-bottom: 8px;
-    }
+    .faq-categoria { margin-bottom: 30px; }
+    .faq-categoria h3 { font-size: 1.3rem; color: var(--primary-dark); margin-bottom: 15px; display: flex; align-items: center; gap: 10px; border-bottom: 2px solid var(--accent); padding-bottom: 8px; }
     .faq-categoria h3 i { color: var(--accent); }
 
-    .faq-item {
-      border-bottom: 1px solid var(--border);
-      padding: 15px 0;
-    }
+    .faq-item { border-bottom: 1px solid var(--border); padding: 15px 0; }
     .faq-item:last-child { border-bottom: none; }
-    .faq-item h4 {
-      font-size: 1.05rem;
-      color: var(--primary-dark);
-      margin-bottom: 0;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-weight: 600;
-      font-family: 'Inter', sans-serif;
-    }
-    .faq-item h4 i {
-      color: var(--accent);
-      transition: transform 0.3s;
-      font-size: 0.9rem;
-    }
-    .faq-item .resposta {
-      font-size: 0.95rem;
-      color: var(--text-dark);
-      margin: 8px 0 0;
-      display: none;
-      line-height: 1.7;
-      padding-right: 20px;
-    }
+    .faq-item h4 { font-size: 1.05rem; color: var(--primary-dark); margin-bottom: 0; cursor: pointer; display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-family: 'Inter', sans-serif; }
+    .faq-item h4 i { color: var(--accent); transition: transform 0.3s; font-size: 0.9rem; }
+    .faq-item .resposta { font-size: 0.95rem; color: var(--text-dark); margin: 8px 0 0; display: none; line-height: 1.7; padding-right: 20px; }
     .faq-item.aberto .resposta { display: block; }
     .faq-item.aberto h4 i { transform: rotate(180deg); }
-    .faq-item .resposta a {
-      color: var(--accent);
-      font-weight: 600;
-      text-decoration: none;
-    }
+    .faq-item .resposta a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .faq-item .resposta a:hover { text-decoration: underline; }
 
-    .cta-inline {
-      background: var(--bg-light);
-      border-left: 4px solid var(--accent);
-      padding: 20px 25px;
-      margin: 20px 0;
-      border-radius: 6px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 15px;
-    }
-    .cta-inline p {
-      margin: 0;
-      font-weight: 600;
-      color: var(--text-dark);
-    }
-    .cta-inline .btn-cta-small {
-      background: var(--primary-dark);
-      color: white;
-      padding: 10px 25px;
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.85rem;
-      transition: background 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      white-space: nowrap;
-    }
+    .cta-inline { background: var(--bg-light); border-left: 4px solid var(--accent); padding: 20px 25px; margin: 20px 0; border-radius: 6px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px; }
+    .cta-inline p { margin: 0; font-weight: 600; color: var(--text-dark); }
+    .cta-inline .btn-cta-small { background: var(--primary-dark); color: #fff; padding: 10px 25px; border-radius: 4px; text-decoration: none; font-weight: 700; font-size: 0.85rem; transition: background 0.2s; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
     .cta-inline .btn-cta-small:hover { background: var(--primary); }
 
-    /* ===== BACKLINKS ===== */
-    .backlinks-section {
-      background: var(--bg-light);
-      padding: 40px 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .backlinks-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 15px;
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    .backlink-item {
-      background: white;
-      padding: 12px 18px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      text-align: center;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .backlink-item:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 4px 15px rgba(0,0,0,0.06);
-    }
-    .backlink-item a {
-      color: var(--text-dark);
-      text-decoration: none;
-      font-weight: 500;
-      font-size: 0.85rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
+    .backlinks-section { background: var(--bg-light); padding: 40px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .backlinks-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; max-width: 800px; margin: 0 auto; }
+    .backlink-item { background: #fff; padding: 12px 18px; border-radius: 6px; border: 1px solid var(--border); text-align: center; transition: transform 0.2s, box-shadow 0.2s; }
+    .backlink-item:hover { transform: translateY(-3px); box-shadow: 0 4px 15px rgba(0,0,0,0.06); }
+    .backlink-item a { color: var(--text-dark); text-decoration: none; font-weight: 500; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; gap: 8px; }
     .backlink-item a i { color: var(--accent); font-size: 1.1rem; }
     .backlink-item a:hover { color: var(--accent); }
 
-    /* ===== CTA ===== */
-    .cta-box {
-      background: var(--primary-dark);
-      color: white;
-      padding: 40px;
-      border-radius: 8px;
-      text-align: center;
-      margin: 40px 0;
-    }
-    .cta-box h3 {
-      color: white;
-      font-size: 1.8rem;
-      margin-bottom: 10px;
-    }
-    .cta-box p {
-      color: #cbd5e1;
-      margin-bottom: 20px;
-    }
-    .btn-cta {
-      background: var(--accent);
-      color: var(--primary-dark);
-      padding: 14px 40px;
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 1rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      transition: background 0.2s;
-    }
+    .cta-box { background: var(--primary-dark); color: #fff; padding: 40px; border-radius: 8px; text-align: center; margin: 40px 0; }
+    .cta-box h3 { color: #fff; font-size: 1.8rem; margin-bottom: 10px; }
+    .cta-box p { color: #cbd5e1; margin-bottom: 20px; }
+    .btn-cta { background: var(--accent); color: var(--primary-dark); padding: 14px 40px; border-radius: 4px; text-decoration: none; font-weight: 700; font-size: 1rem; display: inline-flex; align-items: center; gap: 10px; transition: background 0.2s; }
     .btn-cta:hover { background: var(--accent-hover); }
 
-    .btn-emergency-float {
-      position: fixed;
-      bottom: 25px;
-      right: 25px;
-      background: #25d366;
-      color: white;
-      padding: 14px 22px;
-      border-radius: 50px;
-      text-decoration: none;
-      font-weight: 700;
-      font-size: 0.9rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
-      z-index: 999;
-      animation: pulse-green 2s infinite;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
+    .btn-emergency-float { position: fixed; bottom: 25px; right: 25px; background: #25d366; color: #fff; padding: 14px 22px; border-radius: 50px; text-decoration: none; font-weight: 700; font-size: 0.9rem; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); z-index: 999; animation: pulse-green 2s infinite; text-transform: uppercase; letter-spacing: 0.5px; }
 
-    /* ===== ACCESSIBILITY TOOLBAR ===== */
-    .accessibility-toolbar-toggle {
-      position: fixed;
-      bottom: 70px;
-      left: 20px;
-      z-index: 9998;
-      background: var(--primary-dark, #0b251e);
-      color: white;
-      border: 2px solid var(--accent, #c5a880);
-      border-radius: 50%;
-      width: 52px;
-      height: 52px;
-      font-size: 1.5rem;
-      cursor: pointer;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-      transition: transform 0.2s, background 0.2s;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .accessibility-toolbar-toggle:hover {
-      transform: scale(1.05);
-      background: var(--accent, #c5a880);
-      color: var(--primary-dark, #0b251e);
-    }
-    .accessibility-toolbar {
-      position: fixed;
-      bottom: 180px;
-      left: 20px;
-      z-index: 9997;
-      background: rgba(11, 37, 30, 0.95);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--accent, #c5a880);
-      border-radius: 12px;
-      padding: 20px 16px;
-      width: 220px;
-      box-shadow: 0 8px 40px rgba(0,0,0,0.5);
-      display: none;
-      flex-direction: column;
-      gap: 12px;
-      color: #e2e8f0;
-      font-family: 'Inter', sans-serif;
-    }
+    .accessibility-toolbar-toggle { position: fixed; bottom: 70px; left: 20px; z-index: 9998; background: var(--primary-dark); color: #fff; border: 2px solid var(--accent); border-radius: 50%; width: 52px; height: 52px; font-size: 1.5rem; cursor: pointer; box-shadow: 0 4px 20px rgba(0,0,0,0.3); transition: transform 0.2s, background 0.2s; display: flex; align-items: center; justify-content: center; }
+    .accessibility-toolbar-toggle:hover { transform: scale(1.05); background: var(--accent); color: var(--primary-dark); }
+    .accessibility-toolbar { position: fixed; bottom: 180px; left: 20px; z-index: 9997; background: rgba(11, 37, 30, 0.95); backdrop-filter: blur(12px); border: 1px solid var(--accent); border-radius: 12px; padding: 20px 16px; width: 220px; box-shadow: 0 8px 40px rgba(0,0,0,0.5); display: none; flex-direction: column; gap: 12px; color: #e2e8f0; font-family: 'Inter', sans-serif; }
     .accessibility-toolbar.open { display: flex; }
-    .accessibility-toolbar .toolbar-title {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--accent, #c5a880);
-      text-align: center;
-      border-bottom: 1px solid rgba(255,255,255,0.1);
-      padding-bottom: 8px;
-      margin-bottom: 4px;
-    }
-    .accessibility-toolbar .btn-group {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6px;
-    }
-    .accessibility-toolbar button {
-      background: rgba(255,255,255,0.08);
-      border: 1px solid rgba(255,255,255,0.15);
-      color: #e2e8f0;
-      padding: 8px 6px;
-      border-radius: 6px;
-      font-size: 0.7rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.2s, border-color 0.2s;
-      font-family: 'Inter', sans-serif;
-      text-transform: uppercase;
-      letter-spacing: 0.3px;
-    }
-    .accessibility-toolbar button:hover {
-      background: rgba(255,255,255,0.15);
-      border-color: var(--accent, #c5a880);
-    }
-    .accessibility-toolbar button.active {
-      background: var(--accent, #c5a880);
-      color: var(--primary-dark, #0b251e);
-      border-color: var(--accent, #c5a880);
-    }
+    .accessibility-toolbar .toolbar-title { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); text-align: center; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 8px; margin-bottom: 4px; }
+    .accessibility-toolbar .btn-group { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+    .accessibility-toolbar button { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15); color: #e2e8f0; padding: 8px 6px; border-radius: 6px; font-size: 0.7rem; font-weight: 600; cursor: pointer; transition: background 0.2s, border-color 0.2s; font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: 0.3px; }
+    .accessibility-toolbar button:hover { background: rgba(255,255,255,0.15); border-color: var(--accent); }
+    .accessibility-toolbar button.active { background: var(--accent); color: var(--primary-dark); border-color: var(--accent); }
 
     footer { background: var(--primary-dark); color: #cbd5e1; padding: 50px 0 30px; border-top: 4px solid var(--accent); }
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 30px; margin-bottom: 40px; font-size: 0.9rem; }
-    .footer-col h5 { color: white; margin-bottom: 15px; font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; }
+    .footer-col h5 { color: #fff; margin-bottom: 15px; font-size: 1rem; text-transform: uppercase; letter-spacing: 1px; }
     .footer-col ul { list-style: none; }
     .footer-col ul li { margin-bottom: 8px; }
     .footer-col ul li a { color: #cbd5e1; text-decoration: none; cursor: pointer; }
@@ -516,7 +153,6 @@
     @keyframes pulse { 0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(153, 27, 27, 0.7); } 70% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(153, 27, 27, 0); } 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(153, 27, 27, 0); } }
     @keyframes pulse-green { 0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); } 70% { transform: scale(1.03); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); } 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
 
-    /* ===== RESPONSIVIDADE ===== */
     @media (max-width: 992px) {
       body { padding-top: 150px; }
       header { top: 70px; height: 75px; }
@@ -524,33 +160,11 @@
       .top-container { flex-direction: column; gap: 6px; text-align: center; }
       .top-contact-info { flex-direction: column; gap: 2px; }
       .menu-toggle { display: flex; }
-      .nav-menu {
-        position: fixed;
-        top: 145px;
-        right: -100%;
-        background: rgba(11, 37, 30, 0.98);
-        flex-direction: column;
-        width: 100%;
-        height: calc(100vh - 145px);
-        gap: 25px;
-        padding: 40px 20px;
-        transition: right 0.3s ease;
-        z-index: 999;
-        border-top: 1px solid var(--accent);
-        align-items: center;
-      }
+      .nav-menu { position: fixed; top: 145px; right: -100%; background: rgba(11, 37, 30, 0.98); flex-direction: column; width: 100%; height: calc(100vh - 145px); gap: 25px; padding: 40px 20px; transition: right 0.3s ease; z-index: 999; border-top: 1px solid var(--accent); align-items: center; }
       .nav-menu > li { width: 100%; text-align: center; }
       .nav-menu > li > a { font-size: 1rem !important; border-bottom: none !important; }
       .nav-menu > li > a:hover { border-bottom: none !important; }
-      .dropdown-content {
-        position: static;
-        background: transparent;
-        border: none;
-        box-shadow: none;
-        padding-left: 20px;
-        min-width: auto;
-        display: none !important;
-      }
+      .dropdown-content { position: static; background: transparent; border: none; box-shadow: none; padding-left: 20px; min-width: auto; display: none !important; }
       .dropdown.open .dropdown-content { display: block !important; }
       .dropdown-content li a { font-size: 0.9rem; padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.05) !important; }
       #menu-checkbox:checked ~ .nav-menu { right: 0; }
@@ -562,14 +176,7 @@
       .filtro-faq { gap: 6px; }
       .filtro-faq button { font-size: 0.7rem; padding: 6px 14px; }
       .cta-inline { flex-direction: column; align-items: stretch; text-align: center; }
-      .accessibility-toolbar {
-        width: 190px;
-        bottom: 180px;
-        left: 10px;
-        padding: 15px 12px;
-      }
-      .accessibility-toolbar .btn-group { grid-template-columns: 1fr 1fr; gap: 4px; }
-      .accessibility-toolbar button { font-size: 0.6rem; padding: 6px 4px; }
+      .accessibility-toolbar { width: 190px; bottom: 180px; left: 10px; padding: 15px 12px; }
       .accessibility-toolbar-toggle { width: 46px; height: 46px; font-size: 1.2rem; bottom: 70px; left: 10px; }
     }
     @media (max-width: 600px) {
@@ -580,7 +187,7 @@
 </head>
 <body>
 
-  <!-- ===== TOP BAR ===== -->
+  <!-- TOP BAR -->
   <div class="top-bar">
     <div class="container top-container">
       <div class="top-contact-info">
@@ -590,18 +197,16 @@
       <div class="top-socials">
         <a href="https://www.instagram.com/adv.veracatarina/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
         <a href="https://www.facebook.com/AdvocaciaVeraCatarina" target="_blank" rel="noopener" title="Facebook"><i class="fab fa-facebook"></i></a>
-        <a href="https://advocaciasapucaia.blogspot.com/" target="_blank" rel="noopener" title="Blogger Institucional"><i class="fab fa-blogger"></i></a>
-        <a href="https://api.whatsapp.com/send?phone=555134502229" target="_blank" rel="noopener" title="Atendimento WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://advocaciasapucaia.blogspot.com/" target="_blank" rel="noopener" title="Blogger"><i class="fab fa-blogger"></i></a>
+        <a href="https://api.whatsapp.com/send?phone=555134502229" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
       </div>
     </div>
   </div>
 
-  <!-- ===== WHATSAPP FLUTUANTE ===== -->
   <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20de%20FAQ%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida." class="btn-emergency-float" target="_blank" rel="noopener">
     <i class="fab fa-whatsapp"></i> Fale Conosco
   </a>
 
-  <!-- ===== HEADER ===== -->
   <header>
     <div class="container nav-container">
       <a href="index.html" class="logo">
@@ -609,19 +214,14 @@
         <span class="sub-txt">Advocacia Especializada</span>
       </a>
       <input type="checkbox" id="menu-checkbox">
-      <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu de navegação">
-        <span></span><span></span><span></span>
-      </label>
-
+      <label for="menu-checkbox" class="menu-toggle" aria-label="Abrir menu de navegação"><span></span><span></span><span></span></label>
       <ul class="nav-menu">
         <li><a href="index.html">Início</a></li>
         <li><a href="index.html#atuacao">Áreas de Atuação</a></li>
         <li><a href="noticias.html">Notícias</a></li>
         <li><a href="contato.html">Contato</a></li>
         <li class="dropdown" onmouseenter="openDropdown()" onmouseleave="closeDropdown()">
-          <a href="javascript:void(0)" onclick="toggleDropdown()" class="dropbtn">
-            Mais <i class="fas fa-chevron-down" style="font-size:0.5rem; margin-left:4px;"></i>
-          </a>
+          <a href="javascript:void(0)" onclick="toggleDropdown()" class="dropbtn">Mais <i class="fas fa-chevron-down" style="font-size:0.5rem;margin-left:4px;"></i></a>
           <ul class="dropdown-content">
             <li><a href="index.html#servicos">Utilidades</a></li>
             <li><a href="index.html#restrito">Canal Restrito</a></li>
@@ -631,16 +231,11 @@
             <li><a href="acessibilidade.html">♿ Acessibilidade</a></li>
           </ul>
         </li>
-        <li>
-          <a href="https://api.whatsapp.com/send?phone=555134502229&text=URGENTE%20-%20Plant%C3%A3o%2024h" target="_blank" class="btn-emergency-nav">
-            <i class="fas fa-shield-halved"></i> Plantão 24h
-          </a>
-        </li>
+        <li><a href="https://api.whatsapp.com/send?phone=555134502229&text=URGENTE%20-%20Plant%C3%A3o%2024h" target="_blank" class="btn-emergency-nav"><i class="fas fa-shield-halved"></i> Plantão 24h</a></li>
       </ul>
     </div>
   </header>
 
-  <!-- ===== CONTEÚDO PRINCIPAL ===== -->
   <main id="main-content">
     <section class="page-hero">
       <div class="container">
@@ -649,19 +244,16 @@
       </div>
     </section>
 
-    <!-- ===== IMAGEM ILUSTRATIVA ===== -->
+    <!-- IMAGEM ILUSTRATIVA -->
     <div style="text-align: center; padding: 30px 20px 10px; background: var(--bg-light);">
       <div style="max-width: 500px; margin: 0 auto;">
-        <img
-          src="https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/faq-juridico-perguntas-frequentes-advocacia.jpg"
-          alt="Perguntas Frequentes (FAQ) – Dúvidas sobre Direito de Família, Criminal, Trabalhista, Digital e mais – Advocacia Vera Catarina"
-          title="FAQ Jurídico – Tire suas dúvidas sobre direitos e processos judiciais | Dra. Vera Catarina"
-          loading="lazy"
-          style="max-width: 500px; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); display: block; margin: 0 auto;"
-        />
+        <img src="https://raw.githubusercontent.com/veracatarina/veracatarina.github.io/main/faq-juridico-perguntas-frequentes-advocacia.jpg"
+             alt="Perguntas Frequentes (FAQ) – Dúvidas sobre Direito de Família, Criminal, Trabalhista, Digital e mais – Advocacia Vera Catarina"
+             title="FAQ Jurídico – Tire suas dúvidas sobre direitos e processos judiciais | Dra. Vera Catarina"
+             loading="lazy"
+             style="max-width: 500px; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); display: block; margin: 0 auto;" />
         <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 8px; font-style: italic;">
-          <i class="fas fa-question-circle" style="color: var(--accent);"></i>
-          Tire suas dúvidas sobre temas jurídicos com a Dra. Vera Catarina
+          <i class="fas fa-question-circle" style="color: var(--accent);"></i> Tire suas dúvidas sobre temas jurídicos com a Dra. Vera Catarina
         </p>
       </div>
     </div>
@@ -673,7 +265,7 @@
           Esta é a <strong>central de perguntas e respostas sobre Direito</strong> do site da Dra. Vera Catarina. Selecione a categoria abaixo ou role a página para encontrar respostas para as perguntas mais frequentes. Se não encontrar o que procura, <a href="#contato" style="color:var(--accent); font-weight:600;">fale diretamente conosco</a>.
         </p>
 
-        <!-- ===== FILTROS ===== -->
+        <!-- FILTROS -->
         <div class="filtro-faq" id="filtrosFaq">
           <button class="filtro-btn ativo" data-categoria="todos">📌 Todas</button>
           <button class="filtro-btn" data-categoria="familia">👨‍👩‍👧‍👦 Família</button>
@@ -690,10 +282,10 @@
           <button class="filtro-btn" data-categoria="tecnologia">🤖 Tecnologia</button>
         </div>
 
-        <!-- ===== FAQ ===== -->
+        <!-- FAQ -->
         <div id="faqContainer">
 
-          <!-- ===== CATEGORIA: DIREITO DE FAMÍLIA ===== -->
+          <!-- ===== FAMÍLIA ===== -->
           <div class="faq-categoria" data-categoria="familia">
             <h3><i class="fas fa-people-roof"></i> Direito de Família</h3>
 
@@ -715,14 +307,13 @@
 
             <div class="faq-item"><h4>Como funciona a usucapião? <i class="fas fa-chevron-down"></i></h4><div class="resposta">Usucapião é a forma de adquirir a propriedade de um imóvel pela posse prolongada e ininterrupta. Os prazos variam de 5 a 15 anos, dependendo do tipo. <a href="direito-civil.html">Saiba mais sobre Direito Civil</a></div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>📌 <strong>Precisa de orientação sobre Direito de Família?</strong> Conte com 40 anos de experiência.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20de%20Fam%C3%ADlia%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: DIREITO CRIMINAL ===== -->
+          <!-- ===== CRIMINAL ===== -->
           <div class="faq-categoria" data-categoria="criminal">
             <h3><i class="fas fa-shield-halved"></i> Direito Criminal</h3>
 
@@ -736,14 +327,13 @@
 
             <div class="faq-item"><h4>O que fazer em caso de acusação de crime de trânsito? <i class="fas fa-chevron-down"></i></h4><div class="resposta">Crimes de trânsito (ex: embriaguez, lesão corporal) exigem defesa técnica especializada. É importante <strong>não assinar nada sem orientação</strong> e buscar um advogado criminalista imediatamente.</div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline" style="border-left-color: var(--danger);">
               <p>🚨 <strong>Urgente? Precisando de assistência criminal agora?</strong> Plantão 24h disponível.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=URGENTE%20-%20Preciso%20de%20assist%C3%AAncia%20criminal%20imediata." target="_blank" class="btn-cta-small" style="background:var(--danger);"><i class="fas fa-shield-halved"></i> Plantão 24h</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: DIREITO TRABALHISTA ===== -->
+          <!-- ===== TRABALHISTA ===== -->
           <div class="faq-categoria" data-categoria="trabalhista">
             <h3><i class="fas fa-briefcase"></i> Direito Trabalhista</h3>
 
@@ -757,14 +347,13 @@
 
             <div class="faq-item"><h4>Como calcular verbas rescisórias? <i class="fas fa-chevron-down"></i></h4><div class="resposta">As verbas incluem <strong>saldo de salário, aviso prévio, férias proporcionais + 1/3, 13º salário proporcional, FGTS + multa de 40%</strong>. O cálculo varia conforme o tipo de rescisão. Consulte um advogado para simulação precisa.</div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>📋 <strong>Teve seus direitos trabalhistas violados?</strong> Garanta o que é seu por lei.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Trabalhista%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: DIREITO DIGITAL ===== -->
+          <!-- ===== DIGITAL ===== -->
           <div class="faq-categoria" data-categoria="digital">
             <h3><i class="fas fa-laptop-code"></i> Direito Digital</h3>
 
@@ -784,14 +373,13 @@
 
             <div class="faq-item"><h4>O que é prova digital e como preservá-la? <i class="fas fa-chevron-down"></i></h4><div class="resposta">Prova digital é qualquer evidência eletrônica (prints, e-mails, logs, metadados). Para preservá-la, é essencial <strong>documentar a cadeia de custódia</strong>, não alterar os arquivos e, em casos complexos, contratar uma perícia digital. <a href="provas-digitais.html">Saiba mais sobre Provas Digitais</a></div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline" style="border-left-color: #25d366;">
               <p>💻 <strong>Vítima de crime virtual ou golpe financeiro?</strong> Conte com suporte jurídico e perícia digital.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Digital%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: DIREITO DO CONSUMIDOR ===== -->
+          <!-- ===== CONSUMIDOR ===== -->
           <div class="faq-categoria" data-categoria="consumidor">
             <h3><i class="fas fa-scale-balanced"></i> Direito do Consumidor</h3>
 
@@ -803,14 +391,13 @@
 
             <div class="faq-item"><h4>O que é o golpe do chip (Sim Swap) e como processar a operadora? <i class="fas fa-chevron-down"></i></h4><div class="resposta">O <strong>golpe do chip</strong> ocorre quando criminosos clonam seu número de celular para acessar contas bancárias. As operadoras podem ser responsabilizadas se não adotarem medidas de segurança. É possível processá-las por <strong>falha na prestação de serviço</strong>.</div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>🛒 <strong>Seus direitos como consumidor foram violados?</strong> Conte com 40 anos de experiência.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Consumidor%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: PREVIDENCIÁRIO ===== -->
+          <!-- ===== PREVIDENCIÁRIO ===== -->
           <div class="faq-categoria" data-categoria="previdenciario">
             <h3><i class="fas fa-users-rays"></i> Direito Previdenciário</h3>
 
@@ -822,14 +409,13 @@
 
             <div class="faq-item"><h4>Meu auxílio-doença foi negado pelo INSS. O que fazer? <i class="fas fa-chevron-down"></i></h4><div class="resposta">Cabe <strong>recurso administrativo</strong> ao INSS ou, se negado novamente, <strong>ação judicial</strong>. A documentação médica completa é essencial. <a href="direito-previdenciario.html">Saiba mais sobre Direito Previdenciário</a></div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>📜 <strong>Dúvidas sobre aposentadoria ou benefícios do INSS?</strong> Simule seu caso agora.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Previdenci%C3%A1rio%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: INFÂNCIA E JUVENTUDE ===== -->
+          <!-- ===== INFÂNCIA ===== -->
           <div class="faq-categoria" data-categoria="infancia">
             <h3><i class="fas fa-shield-halved"></i> Infância e Juventude</h3>
 
@@ -843,14 +429,13 @@
 
             <div class="faq-item"><h4>O que é o Marco Legal da Primeira Infância? <i class="fas fa-chevron-down"></i></h4><div class="resposta">A <strong>Lei 13.257/2016</strong> estabelece políticas integradas para crianças de 0 a 6 anos, ampliando a proteção do ECA e garantindo desenvolvimento pleno, com foco em saúde, educação e proteção social. <a href="noticias/marco-legal-primeira-infancia.html">Leia nosso artigo completo</a></div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline" style="border-left-color: #ff6b6b;">
               <p>👶 <strong>Proteja a infância! Precisa de orientação sobre direitos de crianças e adolescentes?</strong></p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Inf%C3%A2ncia%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: DIREITO CIVIL ===== -->
+          <!-- ===== CIVIL ===== -->
           <div class="faq-categoria" data-categoria="civil">
             <h3><i class="fas fa-gavel"></i> Direito Civil e Sucessões</h3>
 
@@ -862,14 +447,13 @@
 
             <div class="faq-item"><h4>Como cobrar judicialmente um devedor? <i class="fas fa-chevron-down"></i></h4><div class="resposta">A cobrança judicial pode ser feita por meio de <strong>execução de título</strong> (se houver cheque, duplicata ou nota promissória) ou <strong>ação de cobrança</strong> (conhecimento). Analisamos cada caso para definir a estratégia mais rápida e eficaz.</div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>🏛️ <strong>Dúvidas sobre inventário, usucapião ou contratos?</strong> Proteja seu patrimônio.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Civil%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: ADVOCACIA EMPRESARIAL ===== -->
+          <!-- ===== EMPRESARIAL ===== -->
           <div class="faq-categoria" data-categoria="empresarial">
             <h3><i class="fas fa-handshake"></i> Advocacia Empresarial</h3>
 
@@ -881,14 +465,13 @@
 
             <div class="faq-item"><h4>Como contratar um advogado correspondente para minha empresa? <i class="fas fa-chevron-down"></i></h4><div class="resposta">A Dra. Vera Catarina atua como <strong>correspondente jurídica</strong> em Sapucaia do Sul, Vale dos Sinos, Porto Alegre e região metropolitana, realizando diligências, audiências e atos processuais para escritórios de todo o Brasil. <a href="apoio-juridico-diligencias.html">Saiba mais sobre Correspondente Jurídico</a></div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>🏢 <strong>Proteja sua empresa com assessoria jurídica especializada.</strong></p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Empresarial%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: CORRESPONDENTE JURÍDICO ===== -->
+          <!-- ===== CORRESPONDENTE ===== -->
           <div class="faq-categoria" data-categoria="correspondente">
             <h3><i class="fas fa-people-arrows"></i> Correspondente Jurídico</h3>
 
@@ -900,18 +483,20 @@
 
             <div class="faq-item"><h4>Quais áreas do Direito vocês atendem como correspondente? <i class="fas fa-chevron-down"></i></h4><div class="resposta">Atendemos em todas as áreas: <strong>Cível, Trabalhista, Criminal, Família, Consumidor, Previdenciário, Digital e Empresarial</strong>. A Dra. Vera Catarina tem 40 anos de experiência e está habilitada a realizar atos em qualquer uma dessas especialidades.</div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline" style="border-left-color: #8B0000;">
               <p>📌 <strong>Precisa de um correspondente jurídico em Sapucaia do Sul ou Porto Alegre?</strong> Atendemos todo o Vale dos Sinos.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Correspondente%20e%20gostaria%20de%20contratar%20seus%20servi%C3%A7os." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Solicitar Correspondente</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: LEIS E JURISPRUDÊNCIA ===== -->
+          <!-- ===== LEIS E JURISPRUDÊNCIA ===== -->
           <div class="faq-categoria" data-categoria="leis">
             <h3><i class="fas fa-book"></i> Leis e Jurisprudência</h3>
 
             <div class="faq-item"><h4>O que mudou com a Lei Felca (ECA Digital)? <i class="fas fa-chevron-down"></i></h4><div class="resposta">A <strong>Lei Felca (Lei 15.211/2025)</strong>, em vigor desde março de 2026, proíbe a autodeclaração de idade em redes sociais, jogos e apostas, exigindo <strong>verificação documental rígida (CPF)</strong> e controle parental obrigatório para menores de 16 anos. Plataformas e startups buscam assessoria para compliance. <a href="infancia-e-juventude.html">Saiba mais sobre ECA Digital</a></div></div>
+
+            <!-- ✅ NOVA PERGUNTA: FERIADO FORENSE (8/12) -->
+            <div class="faq-item"><h4>8 de dezembro é feriado? Qual a diferença entre feriado forense e feriado geral? <i class="fas fa-chevron-down"></i></h4><div class="resposta">Depende. O <strong>Dia da Justiça</strong> (8 de dezembro), instituído pelo Decreto-Lei nº 8.292/1945, é <strong>feriado forense</strong> — paralisa apenas o Judiciário e prorroga prazos processuais. <strong>Não é feriado nacional para trabalhadores</strong>. Porém, em alguns municípios, como <strong>Sapucaia do Sul</strong>, o 8 de dezembro é <strong>feriado municipal</strong> por causa da padroeira Nossa Senhora da Conceição (Lei Municipal nº 255/1969). Trabalhou no feriado? Pode ter direito a pagamento em dobro ou folga compensatória. <a href="noticias/nossa-senhora-conceicao-padroeira-sapucaia-do-sul.html">Leia o artigo completo</a></div></div>
 
             <div class="faq-item"><h4>O que é a Lei Carolina Dieckmann? <i class="fas fa-chevron-down"></i></h4><div class="resposta">A <strong>Lei Carolina Dieckmann (12.737/2012)</strong> tipificou como crime a invasão de dispositivos informáticos (hackeamento), com pena de reclusão de 1 a 4 anos. É uma das principais leis de proteção contra crimes cibernéticos.</div></div>
 
@@ -925,14 +510,13 @@
 
             <div class="faq-item"><h4>O que é o Tema 1.260 do STF sobre dupla responsabilidade? <i class="fas fa-chevron-down"></i></h4><div class="resposta">O STF validou no <strong>Tema 1.260</strong> a independência de instâncias, permitindo que uma mesma conduta seja punida tanto na esfera de improbidade administrativa quanto na criminal eleitoral, sem violar o princípio do <em>non bis in idem</em>.</div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>📜 <strong>Dúvidas sobre leis e jurisprudência?</strong> Conte com uma análise técnica da Dra. Vera Catarina.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Leis%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
             </div>
           </div>
 
-          <!-- ===== CATEGORIA: TECNOLOGIA E INOVAÇÃO ===== -->
+          <!-- ===== TECNOLOGIA ===== -->
           <div class="faq-categoria" data-categoria="tecnologia">
             <h3><i class="fas fa-robot"></i> Tecnologia e Inovação Jurídica</h3>
 
@@ -944,7 +528,6 @@
 
             <div class="faq-item"><h4>O que é IA Generativa e como ela impacta o Direito? <i class="fas fa-chevron-down"></i></h4><div class="resposta">A <strong>IA Generativa</strong> (como o ChatGPT) tem sido usada para automação de peças e análise de contratos. No entanto, julgados recentes (TJ/SP e TJ/PR) têm <strong>multado advogados que citaram jurisprudências falsas geradas por IA</strong>, destacando a importância de verificar a veracidade das fontes.</div></div>
 
-            <!-- CTA INLINE -->
             <div class="cta-inline">
               <p>🤖 <strong>Tecnologia e Direito caminham juntos.</strong> Conte com a Dra. Vera Catarina para inovar em sua estratégia.</p>
               <a href="https://api.whatsapp.com/send?phone=555134502229&text=Ol%C3%A1%20Dra.%20Vera%2C%20vim%20pelo%20FAQ%20Tecnologia%20e%20gostaria%20de%20uma%20orienta%C3%A7%C3%A3o." target="_blank" class="btn-cta-small"><i class="fab fa-whatsapp"></i> Falar agora</a>
@@ -953,7 +536,7 @@
 
         </div><!-- /faqContainer -->
 
-        <!-- ===== CTA FINAL ===== -->
+        <!-- CTA FINAL -->
         <div class="cta-box">
           <h3>Não encontrou sua pergunta?</h3>
           <p>A Dra. Vera Catarina está pronta para esclarecer suas dúvidas com atendimento personalizado. Entre em contato agora.</p>
@@ -968,7 +551,7 @@
       </div>
     </section>
 
-    <!-- ===== BACKLINKS ===== -->
+    <!-- BACKLINKS -->
     <section class="backlinks-section">
       <div class="container">
         <h3 style="text-align: center; font-size: 1.3rem; color: var(--primary-dark); margin-bottom: 15px;">
@@ -992,7 +575,7 @@
     </section>
   </main>
 
-  <!-- ===== FOOTER ===== -->
+  <!-- FOOTER -->
   <footer>
     <div class="container">
       <div class="footer-grid">
@@ -1031,12 +614,13 @@
       <div class="footer-bottom">
         <p style="margin-bottom:12px;">&copy; 2026 Advocacia Vera Catarina. Todos os direitos reservados. | Desenvolvido em conformidade técnica de SEO, LGPD e Acessibilidade.</p>
         <p style="font-size:0.75rem; color:#94a3b8; display:flex; justify-content:center; align-items:center; gap:8px; flex-wrap:wrap; margin-top:10px;">
-          <span>⚡ Design & Desenvolvimento:</span>
+          <span>⚡ Design &amp; Desenvolvimento:</span>
           <a href="https://fabiowlademir.github.io/" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:none; font-weight:600;">💻 Fábio Wlademir</a>
           <span style="color:rgba(255,255,255,0.2);">·</span>
           <a href="https://www.linkedin.com/in/fabiowlademir" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fab fa-linkedin"></i> LinkedIn</a>
           <span style="color:rgba(255,255,255,0.2);">·</span>
-          <a href="https://www.instagram.com/fabiowlademir" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fab fa-instagram"></i> Instagram</a>
+          <!-- ✅ CORRIGIDO: Instagram com 'rs' no final -->
+          <a href="https://www.instagram.com/fabiowlademirrs" target="_blank" rel="noopener" style="color:#cbd5e1; text-decoration:none;"><i class="fab fa-instagram"></i> Instagram</a>
         </p>
         <div>
           <div class="visitor-counter" title="Total de visualizações de página">
@@ -1049,7 +633,7 @@
     </div>
   </footer>
 
-  <!-- ===== BANNER LGPD ===== -->
+  <!-- BANNER LGPD -->
   <div id="cookie-consent-banner" style="position:fixed; bottom:20px; left:50%; transform:translateX(-50%); width:90%; max-width:900px; background:rgba(11,37,30,0.95); backdrop-filter:blur(10px); padding:18px 25px; border-radius:12px; box-shadow:0 8px 40px rgba(0,0,0,0.6); border:1px solid var(--accent,#c5a880); z-index:9999; display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:15px; font-family:'Inter',sans-serif; transition:opacity 0.4s ease, transform 0.4s ease;">
     <div style="flex:1 1 100%; text-align:center; color:#e2e8f0; font-size:0.9rem; line-height:1.5;">
       <i class="fas fa-shield-alt" style="color:var(--accent,#c5a880); margin-right:8px; font-size:1.1rem;"></i>
@@ -1061,20 +645,13 @@
     </div>
   </div>
 
-  <!-- ===== VLIBRAS ===== -->
-  <div vw class="enabled">
-    <div vw-access-button class="active"></div>
-    <div vw-plugin-wrapper>
-      <div class="vw-plugin-top-wrapper"></div>
-    </div>
-  </div>
+  <!-- VLIBRAS -->
+  <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
   <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
   <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
 
-  <!-- ===== ACESSIBILIDADE JS ===== -->
   <script src="/acessibilidade.js"></script>
 
-  <!-- ===== TOOLBAR DE ACESSIBILIDADE ===== -->
   <button class="accessibility-toolbar-toggle" onclick="toggleAccessibilityToolbar()" aria-label="Abrir ferramentas de acessibilidade">♿</button>
   <div class="accessibility-toolbar" id="accessibilityToolbar">
     <div class="toolbar-title">Acessibilidade</div>
@@ -1090,167 +667,39 @@
     </div>
   </div>
 
- <!-- ===== SCRIPTS ===== -->
-<script>
-  // ===== DROPDOWN (MOBILE) =====
-  function toggleDropdown() {
-    const dropdown = document.querySelector('.dropdown');
-    if (window.innerWidth <= 992) {
-      dropdown.classList.toggle('open');
-    }
-  }
-  function openDropdown() {
-    if (window.innerWidth > 992) {
-      document.querySelector('.dropdown-content').style.display = 'block';
-    }
-  }
-  function closeDropdown() {
-    if (window.innerWidth > 992) {
-      document.querySelector('.dropdown-content').style.display = 'none';
-    }
-  }
-  document.addEventListener('click', function(e) {
-    const dropdown = document.querySelector('.dropdown');
-    if (dropdown && !dropdown.contains(e.target)) {
-      dropdown.classList.remove('open');
-    }
-  });
+  <script>
+    function toggleDropdown(){const d=document.querySelector('.dropdown');if(window.innerWidth<=992)d.classList.toggle('open');}
+    function openDropdown(){if(window.innerWidth>992)document.querySelector('.dropdown-content').style.display='block';}
+    function closeDropdown(){if(window.innerWidth>992)document.querySelector('.dropdown-content').style.display='none';}
+    document.addEventListener('click',function(e){const d=document.querySelector('.dropdown');if(d&&!d.contains(e.target))d.classList.remove('open');});
 
-  // ===== LGPD COOKIES =====
-  function setCookieConsent(choice) {
-    localStorage.setItem('cookieConsent', choice);
-    const banner = document.getElementById('cookie-consent-banner');
-    banner.style.opacity = '0';
-    banner.style.transform = 'translateX(-50%) translateY(20px)';
-    setTimeout(() => { banner.style.display = 'none'; }, 500);
-  }
-  function acceptCookies() {
-    setCookieConsent('accepted');
-    console.log('📊 Cookies de análise ativados.');
-  }
-  function rejectCookies() {
-    setCookieConsent('rejected');
-    console.log('❌ Cookies de análise recusados.');
-  }
-  document.addEventListener('DOMContentLoaded', function() {
-    const consent = localStorage.getItem('cookieConsent');
-    if (consent === 'accepted' || consent === 'rejected') {
-      document.getElementById('cookie-consent-banner').style.display = 'none';
-    }
-  });
+    function setCookieConsent(c){localStorage.setItem('cookieConsent',c);const b=document.getElementById('cookie-consent-banner');b.style.opacity='0';b.style.transform='translateX(-50%) translateY(20px)';setTimeout(()=>{b.style.display='none';},500);}
+    function acceptCookies(){setCookieConsent('accepted');console.log('📊 Cookies de análise ativados.');}
+    function rejectCookies(){setCookieConsent('rejected');console.log('❌ Cookies de análise recusados.');}
+    document.addEventListener('DOMContentLoaded',function(){const c=localStorage.getItem('cookieConsent');if(c==='accepted'||c==='rejected'){document.getElementById('cookie-consent-banner').style.display='none';}});
 
-  // ===== FECHAR MENU MOBILE =====
-  function closeMenu() {
-    document.getElementById('menu-checkbox').checked = false;
-  }
-  document.querySelectorAll('.nav-menu a').forEach(function(link) {
-    link.addEventListener('click', closeMenu);
-  });
+    function closeMenu(){document.getElementById('menu-checkbox').checked=false;}
+    document.querySelectorAll('.nav-menu a').forEach(l=>l.addEventListener('click',closeMenu));
+    const mt=document.querySelector('.menu-toggle'),mc=document.getElementById('menu-checkbox');
+    if(mt&&mc)mc.addEventListener('change',function(){mt.setAttribute('aria-expanded',this.checked?'true':'false');});
 
-  // ===== ARIA EXPANDED =====
-  const menuToggle = document.querySelector('.menu-toggle');
-  const menuCheckbox = document.getElementById('menu-checkbox');
-  if (menuToggle && menuCheckbox) {
-    menuCheckbox.addEventListener('change', function() {
-      menuToggle.setAttribute('aria-expanded', this.checked ? 'true' : 'false');
+    document.querySelectorAll('.faq-item').forEach(function(i){i.addEventListener('click',function(){this.classList.toggle('aberto');});});
+
+    document.querySelectorAll('.filtro-btn').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.filtro-btn').forEach(x=>x.classList.remove('ativo'));this.classList.add('ativo');const cat=this.dataset.categoria;document.querySelectorAll('.faq-categoria').forEach(function(c){if(cat==='todos'||c.dataset.categoria===cat){c.style.display='block';}else{c.style.display='none';}});});});
+
+    function toggleAccessibilityToolbar(){document.getElementById('accessibilityToolbar').classList.toggle('open');}
+    function toggleDarkMode(){document.documentElement.classList.toggle('dark-mode');document.getElementById('darkModeBtn').classList.toggle('active');localStorage.setItem('darkMode',document.documentElement.classList.contains('dark-mode')?'true':'false');}
+    function toggleHighContrast(){document.documentElement.classList.toggle('high-contrast');document.getElementById('highContrastBtn').classList.toggle('active');localStorage.setItem('highContrast',document.documentElement.classList.contains('high-contrast')?'true':'false');}
+    function changeFontSize(a){const s=['font-small','font-medium','font-large','font-xlarge'];const c=s.find(x=>document.documentElement.classList.contains(x))||'font-medium';let i=s.indexOf(c);if(a==='decrease')i=Math.max(0,i-1);else if(a==='increase')i=Math.min(s.length-1,i+1);else if(a==='xincrease')i=Math.min(s.length-1,i+2);else if(a==='reset')i=1;document.documentElement.classList.remove(...s);document.documentElement.classList.add(s[i]);localStorage.setItem('fontSize',s[i]);}
+    function toggleDyslexicFont(){document.documentElement.classList.toggle('dyslexic-font');document.getElementById('dyslexicBtn').classList.toggle('active');localStorage.setItem('dyslexicFont',document.documentElement.classList.contains('dyslexic-font')?'true':'false');}
+    function toggleReducedMotion(){document.documentElement.classList.toggle('reduce-motion');document.getElementById('motionBtn').classList.toggle('active');localStorage.setItem('reduceMotion',document.documentElement.classList.contains('reduce-motion')?'true':'false');}
+    document.addEventListener('DOMContentLoaded',function(){
+      if(localStorage.getItem('darkMode')==='true'){document.documentElement.classList.add('dark-mode');document.getElementById('darkModeBtn').classList.add('active');}
+      if(localStorage.getItem('highContrast')==='true'){document.documentElement.classList.add('high-contrast');document.getElementById('highContrastBtn').classList.add('active');}
+      const fs=localStorage.getItem('fontSize');if(fs)document.documentElement.classList.add(fs);else document.documentElement.classList.add('font-medium');
+      if(localStorage.getItem('dyslexicFont')==='true'){document.documentElement.classList.add('dyslexic-font');document.getElementById('dyslexicBtn').classList.add('active');}
+      if(localStorage.getItem('reduceMotion')==='true'){document.documentElement.classList.add('reduce-motion');document.getElementById('motionBtn').classList.add('active');}
     });
-  }
-
-  // ===== FAQ TOGGLE (CORRIGIDO) =====
-  document.querySelectorAll('.faq-item').forEach(function(item) {
-    item.addEventListener('click', function() {
-      this.classList.toggle('aberto');
-    });
-  });
-
-  // ===== FILTROS =====
-  document.querySelectorAll('.filtro-btn').forEach(function(btn) {
-    btn.addEventListener('click', function() {
-      document.querySelectorAll('.filtro-btn').forEach(function(b) {
-        b.classList.remove('ativo');
-      });
-      this.classList.add('ativo');
-
-      const categoria = this.dataset.categoria;
-      const categorias = document.querySelectorAll('.faq-categoria');
-
-      categorias.forEach(function(cat) {
-        if (categoria === 'todos' || cat.dataset.categoria === categoria) {
-          cat.style.display = 'block';
-        } else {
-          cat.style.display = 'none';
-        }
-      });
-    });
-  });
-
-  // ===== TOOLBAR DE ACESSIBILIDADE =====
-  function toggleAccessibilityToolbar() {
-    document.getElementById('accessibilityToolbar').classList.toggle('open');
-  }
-
-  function toggleDarkMode() {
-    document.documentElement.classList.toggle('dark-mode');
-    document.getElementById('darkModeBtn').classList.toggle('active');
-    localStorage.setItem('darkMode', document.documentElement.classList.contains('dark-mode') ? 'true' : 'false');
-  }
-
-  function toggleHighContrast() {
-    document.documentElement.classList.toggle('high-contrast');
-    document.getElementById('highContrastBtn').classList.toggle('active');
-    localStorage.setItem('highContrast', document.documentElement.classList.contains('high-contrast') ? 'true' : 'false');
-  }
-
-  function changeFontSize(action) {
-    const sizes = ['font-small', 'font-medium', 'font-large', 'font-xlarge'];
-    const current = sizes.find(cls => document.documentElement.classList.contains(cls)) || 'font-medium';
-    let index = sizes.indexOf(current);
-    if (action === 'decrease') index = Math.max(0, index - 1);
-    else if (action === 'increase') index = Math.min(sizes.length - 1, index + 1);
-    else if (action === 'xincrease') index = Math.min(sizes.length - 1, index + 2);
-    else if (action === 'reset') index = 1;
-    document.documentElement.classList.remove(...sizes);
-    document.documentElement.classList.add(sizes[index]);
-    localStorage.setItem('fontSize', sizes[index]);
-  }
-
-  function toggleDyslexicFont() {
-    document.documentElement.classList.toggle('dyslexic-font');
-    document.getElementById('dyslexicBtn').classList.toggle('active');
-    localStorage.setItem('dyslexicFont', document.documentElement.classList.contains('dyslexic-font') ? 'true' : 'false');
-  }
-
-  function toggleReducedMotion() {
-    document.documentElement.classList.toggle('reduce-motion');
-    document.getElementById('motionBtn').classList.toggle('active');
-    localStorage.setItem('reduceMotion', document.documentElement.classList.contains('reduce-motion') ? 'true' : 'false');
-  }
-
-  // Carregar preferências salvas
-  document.addEventListener('DOMContentLoaded', function() {
-    if (localStorage.getItem('darkMode') === 'true') {
-      document.documentElement.classList.add('dark-mode');
-      document.getElementById('darkModeBtn').classList.add('active');
-    }
-    if (localStorage.getItem('highContrast') === 'true') {
-      document.documentElement.classList.add('high-contrast');
-      document.getElementById('highContrastBtn').classList.add('active');
-    }
-    const fontSize = localStorage.getItem('fontSize');
-    if (fontSize) {
-      document.documentElement.classList.add(fontSize);
-    } else {
-      document.documentElement.classList.add('font-medium');
-    }
-    if (localStorage.getItem('dyslexicFont') === 'true') {
-      document.documentElement.classList.add('dyslexic-font');
-      document.getElementById('dyslexicBtn').classList.add('active');
-    }
-    if (localStorage.getItem('reduceMotion') === 'true') {
-      document.documentElement.classList.add('reduce-motion');
-      document.getElementById('motionBtn').classList.add('active');
-    }
-  });
-</script>
+  </script>
 </body>
 </html>
