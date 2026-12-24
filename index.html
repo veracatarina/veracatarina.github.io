@@ -296,6 +296,129 @@
       .grid-services { grid-template-columns: 1fr; }
       .depoimento-destaque { padding: 20px; }
     }
+        /* ===== PAPAI NOEL DE TRENÓ – Boas Festas (versão estilosa) ===== */
+    .santa-sleigh {
+      position: fixed;
+      top: 160px;
+      left: 0;
+      z-index: 950;
+      pointer-events: none;
+      user-select: none;
+      will-change: transform;
+      animation: santa-glide 26s linear infinite;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .santa-emoji {
+      font-size: clamp(3.8rem, 7.5vw, 6rem);
+      line-height: 1;
+      filter:
+        drop-shadow(0 8px 20px rgba(0, 0, 0, 0.55))
+        drop-shadow(0 0 30px rgba(197, 168, 128, 0.45));
+      animation: santa-bob 2.4s ease-in-out infinite;
+    }
+
+    .santa-msg {
+      font-family: 'Cinzel', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: clamp(0.75rem, 1.4vw, 1rem);
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(11, 37, 30, 0.92);
+      border: 1.5px solid rgba(197, 168, 128, 0.7);
+      padding: 6px 18px;
+      border-radius: 100px;
+      white-space: nowrap;
+      box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(197, 168, 128, 0.25);
+      backdrop-filter: blur(8px);
+    }
+
+    @keyframes santa-glide {
+      0%   { transform: translateX(-380px) translateY(0)    rotate(-1deg); }
+      50%  { transform: translateX(calc(100vw + 80px)) translateY(-18px) rotate(1deg); }
+      100% { transform: translateX(-380px) translateY(0)    rotate(-1deg); }
+    }
+
+    @keyframes santa-bob {
+      0%, 100% { transform: translateY(0)    rotate(-2deg); }
+      50%      { transform: translateY(-10px) rotate(2deg);  }
+    }
+
+    /* ===== NEVE CAINDO ===== */
+    .snow-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 945;
+      overflow: hidden;
+    }
+    .snowflake {
+      position: absolute;
+      top: -20px;
+      color: #ffffff;
+      font-size: 1rem;
+      text-shadow: 0 0 8px rgba(255, 255, 255, 0.75);
+      animation: snow-fall linear infinite;
+      opacity: 0.9;
+    }
+    @keyframes snow-fall {
+      0%   { transform: translateY(-20px) translateX(0)    rotate(0deg); }
+      100% { transform: translateY(105vh) translateX(40px) rotate(360deg); }
+    }
+
+    /* ===== BOTÃO DE MÚSICA NATALINA ===== */
+    .santa-music-btn {
+      position: fixed;
+      bottom: 100px;
+      right: 25px;
+      z-index: 999;
+      background: var(--accent);
+      color: var(--primary-dark);
+      border: 2px solid rgba(255, 255, 255, 0.4);
+      border-radius: 50%;
+      width: 52px;
+      height: 52px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 20px rgba(197, 168, 128, 0.5);
+      transition: transform 0.2s, background 0.2s;
+      animation: pulse-music 2.5s ease-in-out infinite;
+    }
+    .santa-music-btn:hover { transform: scale(1.12); background: var(--accent-hover); }
+    .santa-music-btn.playing {
+      background: #25d366;
+      color: #ffffff;
+      border-color: rgba(255, 255, 255, 0.6);
+    }
+    @keyframes pulse-music {
+      0%, 100% { box-shadow: 0 4px 20px rgba(197, 168, 128, 0.5); }
+      50%      { box-shadow: 0 4px 28px rgba(197, 168, 128, 0.9), 0 0 0 8px rgba(197, 168, 128, 0.1); }
+    }
+
+    /* ===== RESPEITAR "REDUZIR ANIMAÇÕES" ===== */
+    body.animacoes-reduzidas .santa-sleigh,
+    body.animacoes-reduzidas .snow-container,
+    body.animacoes-reduzidas .santa-music-btn { display: none !important; }
+
+    /* ===== RESPONSIVO ===== */
+    @media (max-width: 992px) {
+      .santa-sleigh { top: 155px; }
+      .santa-music-btn { bottom: 110px; right: 18px; width: 48px; height: 48px; font-size: 1rem; }
+    }
+    @media (max-width: 600px) {
+      .santa-emoji { font-size: 3rem; }
+      .santa-msg { font-size: 0.65rem; padding: 4px 12px; letter-spacing: 0.15em; }
+    }
   </style>
 </head>
 <body>
@@ -809,7 +932,21 @@
       </div>
     </div>
   </footer>
+  <!-- 🎅 Papai Noel de Trenó – Boas Festas -->
+  <div class="santa-sleigh" aria-hidden="true" title="Boas Festas da Advocacia Vera Catarina!">
+    <span class="santa-emoji">🦌🛷🎅</span>
+    <span class="santa-msg">🎄 Boas Festas 🎄</span>
+  </div>
 
+  <!-- ❄️ Neve caindo -->
+  <div class="snow-container" aria-hidden="true" id="snowContainer"></div>
+
+  <!-- 🎵 Botão de música natalina -->
+  <button class="santa-music-btn" id="santaMusicBtn" type="button"
+          aria-label="Tocar música natalina"
+          title="Tocar / parar música natalina">
+    <i class="fas fa-music" aria-hidden="true"></i>
+  </button>
   <!-- ===== MODAL LEGAL ===== -->
   <div id="legalModal" class="legal-modal">
     <div class="modal-content">
@@ -830,7 +967,98 @@
 
   <!-- ===== ACESSIBILIDADE JS (GLOBAL) ===== -->
   <script src="/acessibilidade.js"></script>
+  <!-- ===== NEVE + MÚSICA NATALINA ===== -->
+  <script>
+    (function () {
+      // --- Neve ---
+      const container = document.getElementById('snowContainer');
+      if (container) {
+        const flocos = 30;
+        for (let i = 0; i < flocos; i++) {
+          const fl = document.createElement('span');
+          fl.className = 'snowflake';
+          fl.textContent = Math.random() > 0.5 ? '❄' : '❅';
+          fl.style.left = (Math.random() * 100) + '%';
+          fl.style.fontSize = (0.6 + Math.random() * 1.2) + 'rem';
+          fl.style.animationDuration = (6 + Math.random() * 10) + 's';
+          fl.style.animationDelay = (Math.random() * 10) + 's';
+          fl.style.opacity = (0.3 + Math.random() * 0.6).toFixed(2);
+          container.appendChild(fl);
+        }
+      }
 
+      // --- Música (Jingle Bells via Web Audio API) ---
+      let audioCtx = null;
+      let musicPlaying = false;
+      let sessionId = 0;
+
+      // Melodia Jingle Bells: E E E | E E E | E G C D E | F F F F | F E E E | E D D E D G
+      const melodia = [
+        [659.25, 1], [659.25, 1], [659.25, 2],
+        [659.25, 1], [659.25, 1], [659.25, 2],
+        [659.25, 1], [783.99, 1], [523.25, 1.5], [587.33, 0.5], [659.25, 3.5],
+        [698.46, 1], [698.46, 1], [698.46, 1.5], [698.46, 0.5],
+        [698.46, 1], [659.25, 1], [659.25, 1], [659.25, 0.5], [659.25, 0.5],
+        [659.25, 1], [587.33, 1], [587.33, 1], [659.25, 1], [587.33, 1.5], [783.99, 2.5]
+      ];
+
+      async function tocarMelodia(minhaSession) {
+        if (!musicPlaying || minhaSession !== sessionId) return;
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === 'suspended') await audioCtx.resume();
+
+        const bpm = 145;
+        const beatDur = 60 / bpm;
+        let t = audioCtx.currentTime + 0.15;
+
+        for (const [freq, beats] of melodia) {
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.value = freq;
+
+          const inicio = t;
+          const fim = t + beatDur * beats * 0.92;
+          gain.gain.setValueAtTime(0, inicio);
+          gain.gain.linearRampToValueAtTime(0.14, inicio + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.001, fim);
+
+          osc.connect(gain).connect(audioCtx.destination);
+          osc.start(inicio);
+          osc.stop(fim + 0.05);
+
+          t += beatDur * beats;
+        }
+
+        const totalDur = (t - audioCtx.currentTime) * 1000 + 600;
+        setTimeout(() => {
+          if (musicPlaying && minhaSession === sessionId) tocarMelodia(minhaSession);
+        }, totalDur);
+      }
+
+      const btn = document.getElementById('santaMusicBtn');
+      if (btn) {
+        btn.addEventListener('click', () => {
+          if (musicPlaying) {
+            musicPlaying = false;
+            sessionId++;
+            try { if (audioCtx) audioCtx.close(); } catch (e) {}
+            audioCtx = null;
+            btn.classList.remove('playing');
+            btn.innerHTML = '<i class="fas fa-music" aria-hidden="true"></i>';
+            btn.setAttribute('aria-label', 'Tocar música natalina');
+          } else {
+            musicPlaying = true;
+            const minhaSession = ++sessionId;
+            btn.classList.add('playing');
+            btn.innerHTML = '<i class="fas fa-volume-high" aria-hidden="true"></i>';
+            btn.setAttribute('aria-label', 'Parar música natalina');
+            tocarMelodia(minhaSession);
+          }
+        });
+      }
+    })();
+  </script>
   <!-- ===== SCRIPTS GERAIS ===== -->
   <script>
     // ===== DROPDOWN (MOBILE) =====
@@ -949,5 +1177,5 @@
       if (event.target == modal) { modal.style.display = 'none'; }
     }
   </script>
-</body>
+  </body>
 </html>
