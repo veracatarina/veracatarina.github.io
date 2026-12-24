@@ -1177,5 +1177,33 @@
       if (event.target == modal) { modal.style.display = 'none'; }
     }
   </script>
+    <!-- 🎄 Exibição sazonal: 1º de dezembro a 6 de janeiro (horário de Brasília) -->
+  <script>
+  (function () {
+    // 1. Data atual no fuso de Brasília (UTC-3), independente do relógio do visitante
+    var agora = new Date();
+    var brasilia = new Date(agora.toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
+
+    var mes = brasilia.getMonth();   // 0 = jan, 11 = dez
+    var dia = brasilia.getDate();
+
+    // 2. Em época? (1º de dezembro até 6 de janeiro, inclusive)
+    var emEpoca = (mes === 11 && dia >= 1) || (mes === 0 && dia <= 6);
+
+    if (!emEpoca) {
+      // 3. Se a música estiver tocando, para antes de remover o botão
+      var btn = document.getElementById('santaMusicBtn');
+      if (btn && btn.classList.contains('playing')) {
+        btn.click();  // o listener da música faz audioCtx.close()
+      }
+
+      // 4. Remove trenó, neve e botão de música
+      document.querySelectorAll(
+        '.santa-sleigh, .snow-container, .santa-music-btn'
+      ).forEach(function (el) { el.remove(); });
+    }
+  })();
+  </script>
+</body>
   </body>
 </html>
